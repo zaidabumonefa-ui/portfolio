@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>زيد أبو منيفة — مطوّر ويب</title>
+  <meta name="description" content="موقع شخصي ثنائي اللغة للمطوّر زيد أبو منيفة: نبذة، مهارات، مشاريع، ووسائل تواصل." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Zaid — Home">
+        <span class="brand-mark">Z</span>
+        <span class="brand-name">Zaid<span class="dot">.</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#about" class="nav-link" data-i18n="nav.about">نبذة</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">المهارات</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">المشاريع</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">تواصل</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="langToggle" type="button" aria-label="Switch language">
+          <span id="langLabel">EN</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4.2" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z" />
+          </svg>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow--1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--2" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">متاح للعمل الحر والمشاريع الجديدة</span>
+          </p>
+
+          <h1 class="hero-title reveal">
+            <span data-i18n="hero.hi">مرحباً، أنا</span>
+            <span class="gradient-text" data-i18n="hero.name">زيد أبو منيفة</span>
+          </h1>
+
+          <p class="hero-subtitle reveal" data-i18n="hero.role">
+            مطوّر واجهات أمامية أبني تجارب ويب سريعة، أنيقة، وسهلة الاستخدام.
+          </p>
+
+          <p class="hero-desc reveal" data-i18n="hero.desc">
+            أحوّل الأفكار إلى مواقع وتطبيقات ويب متكاملة باستخدام HTML وCSS وJavaScript
+            وأدوات حديثة، مع اهتمام خاص بالتفاصيل، الأداء، وتجربة المستخدم.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn--primary" data-i18n="hero.cta1">شاهد أعمالي</a>
+            <a href="#contact" class="btn btn--ghost" data-i18n="hero.cta2">تواصل معي</a>
+          </div>
+
+          <div class="hero-socials reveal" aria-label="Social links">
+            <a href="https://github.com/zaidabumonefa-ui" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.5.1.7-.2.7-.5v-2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.5 10.5 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.2v3.2c0 .3.2.6.7.5A11.2 11.2 0 0 0 12 .8Z"/></svg>
+            </a>
+            <a href="mailto:abumonefa@gmail.com" class="social-link" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15.5v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 2.8 2 2 0 0 1 3.1.6h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.1 8.4a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="code-card">
+            <div class="code-card__bar">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+              <span class="code-card__file">about-me.js</span>
+            </div>
+            <pre class="code-card__body" aria-label="Code sample"><code><span class="c-key">const</span> <span class="c-var">developer</span> = {
+  <span class="c-prop">name</span>: <span class="c-str">"Zaid"</span>,
+  <span class="c-prop">role</span>: <span class="c-str">"Frontend Developer"</span>,
+  <span class="c-prop">skills</span>: [<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"JS"</span>],
+  <span class="c-prop">passion</span>: <span class="c-str">"Clean UI"</span>,
+  <span class="c-prop">available</span>: <span class="c-bool">true</span>
+};</code></pre>
+            <div class="code-card__foot">
+              <span class="pulse"></span>
+              <span data-i18n="hero.cardFoot">جاهز للبناء والتجربة</span>
+            </div>
+          </div>
+
+          <div class="float-chip float-chip--1">⚡ <span data-i18n="hero.chip1">أداء عالٍ</span></div>
+          <div class="float-chip float-chip--2">📱 <span data-i18n="hero.chip2">تصميم متجاوب</span></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span class="scroll-hint__mouse"><span></span></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="about.tag">نبذة عني</span>
+          <h2 class="section-title" data-i18n="about.title">من أنا؟</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p data-i18n="about.p1">
+              أنا مطوّر ويب شغوف ببناء واجهات نظيفة وسريعة. بدأت رحلتي في البرمجة بدافع
+              الفضول لمعرفة كيف تعمل المواقع، ثم تحوّل هذا الفضول إلى شغف يومي بكتابة
+              الكود وتحسين تجربة المستخدم.
+            </p>
+            <p data-i18n="about.p2">
+              أعمل على تحويل التصاميم إلى صفحات حيّة متجاوبة مع جميع الشاشات، مع التركيز
+              على الوصولية، سهولة الصيانة، والأداء. أتعلّم باستمرار وأستمتع بحل المشكلات
+              وتحويل الأفكار المعقّدة إلى واجهات بسيطة.
+            </p>
+
+            <ul class="about-facts">
+              <li><strong data-i18n="about.fact1.k">التخصص</strong><span data-i18n="about.fact1.v">تطوير الواجهات الأمامية</span></li>
+              <li><strong data-i18n="about.fact2.k">الخبرة</strong><span data-i18n="about.fact2.v">مشاريع ويب متكاملة</span></li>
+              <li><strong data-i18n="about.fact3.k">الاهتمام</strong><span data-i18n="about.fact3.v">تجربة المستخدم والأداء</span></li>
+              <li><strong data-i18n="about.fact4.k">اللغة</strong><span data-i18n="about.fact4.v">العربية والإنجليزية</span></li>
+            </ul>
+          </div>
+
+          <div class="about-side reveal">
+            <div class="avatar-card">
+              <div class="avatar-ring">
+                <div class="avatar-initials">ZA</div>
+              </div>
+              <p class="avatar-name" data-i18n="about.name">زيد أبو منيفة</p>
+              <p class="avatar-role" data-i18n="about.role">مطوّر واجهات أمامية</p>
+              <div class="avatar-meta">
+                <span class="meta-pill">HTML</span>
+                <span class="meta-pill">CSS</span>
+                <span class="meta-pill">JavaScript</span>
+                <span class="meta-pill">Git</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="skills.tag">ما أتقنه</span>
+          <h2 class="section-title" data-i18n="skills.title">المهارات والأدوات</h2>
+          <p class="section-sub" data-i18n="skills.sub">مجموعة التقنيات التي أستخدمها لبناء مشاريع الويب.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">🎨</div>
+            <h3 data-i18n="skills.s1.title">تطوير الواجهات</h3>
+            <p data-i18n="skills.s1.desc">بناء صفحات سريعة ومتجاوبة باستخدام أحدث معايير الويب.</p>
+            <div class="chips">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">⚙️</div>
+            <h3 data-i18n="skills.s2.title">أدوات التطوير</h3>
+            <p data-i18n="skills.s2.desc">إدارة الكود والتعاون والنشر بأدوات احترافية.</p>
+            <div class="chips">
+              <span>Git</span><span>GitHub</span><span>VS Code</span><span>npm</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">✨</div>
+            <h3 data-i18n="skills.s3.title">التصميم والتجربة</h3>
+            <p data-i18n="skills.s3.desc">تحويل الأفكار إلى واجهات واضحة وجميلة وسهلة الاستخدام.</p>
+            <div class="chips">
+              <span>UI Design</span><span>Figma</span><span>UX</span><span>Accessibility</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="projects.tag">أعمالي</span>
+          <h2 class="section-title" data-i18n="projects.title">مشاريع مختارة</h2>
+          <p class="section-sub" data-i18n="projects.sub">نماذج من المشاريع التي عملت عليها — يمكنك استبدالها بمشاريعك الخاصة.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-cover project-cover--1">
+              <span class="project-emoji">🛍️</span>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.p1.title">متجر إلكتروني</h3>
+              <p data-i18n="projects.p1.desc">واجهة متجر حديثة مع سلة تسوق، تصفية منتجات، وتصميم متجاوب بالكامل.</p>
+              <div class="chips chips--sm"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <div class="project-links">
+                <a href="https://github.com/zaidabumonefa-ui" target="_blank" rel="noopener" data-i18n="projects.code">الكود</a>
+                <a href="#" class="is-disabled" data-i18n="projects.demo">معاينة</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-cover project-cover--2">
+              <span class="project-emoji">📊</span>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.p2.title">لوحة تحكم</h3>
+              <p data-i18n="projects.p2.desc">لوحة إحصاءات تفاعلية تعرض البيانات في رسوم بيانية وبطاقات واضحة.</p>
+              <div class="chips chips--sm"><span>JavaScript</span><span>Charts</span><span>CSS Grid</span></div>
+              <div class="project-links">
+                <a href="https://github.com/zaidabumonefa-ui" target="_blank" rel="noopener" data-i18n="projects.code">الكود</a>
+                <a href="#" class="is-disabled" data-i18n="projects.demo">معاينة</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-cover project-cover--3">
+              <span class="project-emoji">🌙</span>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.p3.title">موقع شخصي</h3>
+              <p data-i18n="projects.p3.desc">موقع بورتفوليو ثنائي اللغة مع وضع ليلي وتصميم عصري خفيف وسريع.</p>
+              <div class="chips chips--sm"><span>HTML</span><span>CSS</span><span>i18n</span></div>
+              <div class="project-links">
+                <a href="https://github.com/zaidabumonefa-ui" target="_blank" rel="noopener" data-i18n="projects.code">الكود</a>
+                <a href="#" class="is-disabled" data-i18n="projects.demo">معاينة</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="section-tag" data-i18n="contact.tag">لنعمل معاً</span>
+            <h2 class="section-title" data-i18n="contact.title">هل لديك فكرة أو مشروع؟</h2>
+            <p data-i18n="contact.desc">
+              أنا منفتح على الفرص الجديدة والتعاون في المشاريع. راسلني وسأرد عليك في أقرب وقت.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:abumonefa@gmail.com" class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <span>abumonefa@gmail.com</span>
+              </a>
+              <a href="https://github.com/zaidabumonefa-ui" target="_blank" rel="noopener" class="contact-item">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.5.1.7-.2.7-.5v-2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.5 10.5 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.2v3.2c0 .3.2.6.7.5A11.2 11.2 0 0 0 12 .8Z"/></svg>
+                </span>
+                <span>github.com/zaidabumonefa-ui</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name" data-i18n="form.name">الاسم</label>
+              <input id="name" name="name" type="text" required data-i18n-placeholder="form.namePh" placeholder="اسمك الكريم" />
+            </div>
+            <div class="field">
+              <label for="email" data-i18n="form.email">البريد الإلكتروني</label>
+              <input id="email" name="email" type="email" required data-i18n-placeholder="form.emailPh" placeholder="you@example.com" />
+            </div>
+            <div class="field">
+              <label for="message" data-i18n="form.message">رسالتك</label>
+              <textarea id="message" name="message" rows="4" required data-i18n-placeholder="form.messagePh" placeholder="اكتب رسالتك هنا..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" data-i18n="form.send">إرسال الرسالة</button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <span data-i18n="footer.made">صُمّم وبُرمج بـ</span>
+        <span class="heart">♥</span>
+        <span data-i18n="footer.by">بواسطة زيد أبو منيفة</span>
+      </p>
+      <p class="footer-year">© <span id="year"></span> Zaid Abu Monefa</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
